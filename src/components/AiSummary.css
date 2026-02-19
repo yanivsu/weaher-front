@@ -1,0 +1,141 @@
+.ai-summary-wrapper {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: start;
+}
+
+.ai-card {
+  padding: 24px;
+}
+
+.ai-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ai-badge {
+  background: linear-gradient(
+    135deg,
+    rgba(79, 163, 227, 0.2),
+    rgba(0, 212, 170, 0.2)
+  );
+  border: 1px solid rgba(79, 163, 227, 0.3);
+  border-radius: 50px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  color: var(--accent-teal);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.ai-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ai-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ai-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.ai-item-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ai-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ai-item-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.ai-item-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.ai-divider {
+  height: 1px;
+  background: var(--border);
+}
+
+/* Clothing card */
+.clothing-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  min-width: 180px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 154, 86, 0.08),
+    rgba(79, 163, 227, 0.06)
+  );
+  border-color: rgba(255, 154, 86, 0.2);
+  height: 100%;
+}
+
+.clothing-icon {
+  font-size: 2.5rem;
+}
+
+.clothing-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.clothing-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent-warm);
+  font-weight: 600;
+}
+
+.clothing-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .ai-summary-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .clothing-card {
+    flex-direction: row;
+    text-align: right;
+    min-width: unset;
+  }
+}
+
+@media (max-width: 480px) {
+  .ai-card,
+  .clothing-card {
+    padding: 18px 16px;
+  }
+}

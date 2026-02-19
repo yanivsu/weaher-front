@@ -1,0 +1,79 @@
+.weather-chart {
+  padding: 28px;
+}
+
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.chart-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.chart-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.chart-tab {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  color: var(--text-secondary);
+  padding: 6px 14px;
+  font-family: var(--font-heb);
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.chart-tab.active {
+  background: rgba(79,163,227,0.15);
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
+}
+
+.chart-tab:hover:not(.active) {
+  background: rgba(255,255,255,0.05);
+}
+
+.chart-container {
+  direction: ltr;
+}
+
+.chart-tooltip {
+  padding: 12px 16px !important;
+  border-radius: 12px !important;
+  min-width: 120px;
+}
+
+.tooltip-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  font-family: var(--font-heb);
+  direction: rtl;
+}
+
+.tooltip-value {
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: var(--font-heb);
+  direction: rtl;
+}
+
+@media (max-width: 640px) {
+  .weather-chart { padding: 20px 16px; }
+  .chart-header { flex-direction: column; align-items: flex-start; }
+  .chart-tabs { gap: 4px; }
+  .chart-tab { font-size: 0.78rem; padding: 5px 10px; }
+}
