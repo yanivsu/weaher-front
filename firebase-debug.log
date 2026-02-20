@@ -1,0 +1,53 @@
+[debug] [2026-02-19T21:41:59.201Z] ----------------------------------------------------------------------
+[debug] [2026-02-19T21:41:59.202Z] Command:       /usr/local/bin/node /usr/local/bin/firebase init
+[debug] [2026-02-19T21:41:59.202Z] CLI Version:   15.6.0
+[debug] [2026-02-19T21:41:59.203Z] Platform:      darwin
+[debug] [2026-02-19T21:41:59.203Z] Node Version:  v22.16.0
+[debug] [2026-02-19T21:41:59.203Z] Time:          Thu Feb 19 2026 23:41:59 GMT+0200 (שעון ישראל (חורף))
+[debug] [2026-02-19T21:41:59.203Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/mwtr/Downloads/weather-app/frontend
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-02-19T21:42:06.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-19T21:42:06.161Z] > authorizing via signed-in user (yanivsu@gmail.com)
+[debug] [2026-02-19T21:42:06.162Z] Checked if tokens are valid: true, expires at: 1771540561484
+[debug] [2026-02-19T21:42:06.162Z] Checked if tokens are valid: true, expires at: 1771540561484
+[debug] [2026-02-19T21:42:06.164Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli [none]
+[debug] [2026-02-19T21:42:06.633Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli 200
+[debug] [2026-02-19T21:42:06.633Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli {"projectId":"weather-ai-cli","projectNumber":"763234882205","displayName":"weather-ai-cli","name":"projects/weather-ai-cli","resources":{"hostingSite":"weather-ai-cli"},"state":"ACTIVE","etag":"1_05a2a910-a06e-41ec-aea8-ef59ec5922f8"}
+[info] i  Using project weather-ai-cli (weather-ai-cli) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-02-19T21:42:06.649Z] Checked if tokens are valid: true, expires at: 1771540561484
+[debug] [2026-02-19T21:42:06.649Z] Checked if tokens are valid: true, expires at: 1771540561484
+[debug] [2026-02-19T21:42:06.649Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli [none]
+[debug] [2026-02-19T21:42:06.899Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli 200
+[debug] [2026-02-19T21:42:06.899Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/weather-ai-cli {"projectId":"weather-ai-cli","projectNumber":"763234882205","displayName":"weather-ai-cli","name":"projects/weather-ai-cli","resources":{"hostingSite":"weather-ai-cli"},"state":"ACTIVE","etag":"1_05a2a910-a06e-41ec-aea8-ef59ec5922f8"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at /Users/mwtr/Downloads/weather-app/frontend 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=160185030&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
